@@ -1,0 +1,233 @@
+[
+ {
+  "_aviso": "FICTÍCIO – escrito à mão com a estrutura do endpoint ③ (/processos/{cnj}). Nenhum dado real.",
+  "numeroProcesso": "09999991120254058100",
+  "siglaTribunal": "TRF5",
+  "nivelSigilo": 0,
+  "tramitacaoAtual": {
+   "grau": {
+    "sigla": "G1",
+    "nome": "Primeiro Grau",
+    "numero": 1
+   },
+   "partes": [
+    {
+     "polo": "ATIVO",
+     "nome": "SEGURADA FICTÍCIA",
+     "documentosPrincipais": [
+      {
+       "tipo": "CPF",
+       "numero": "00000000000"
+      }
+     ]
+    }
+   ],
+   "documentos": [
+    {
+     "sequencia": 1,
+     "dataHoraJuntada": "2025-03-10T10:00:00.000",
+     "idOrigem": "90000001",
+     "nome": "Petição inicial",
+     "nivelSigilo": "PUBLICO",
+     "tipo": {
+      "codigo": 202,
+      "nome": "Petição Inicial"
+     },
+     "arquivo": {
+      "tipo": "application/pdf",
+      "quantidadePaginas": 12
+     },
+     "hrefBinario": "/processos/09999991120254058100/documentos/e0000000-0000-4000-8000-000000000001/binario",
+     "hrefTexto": "/processos/09999991120254058100/documentos/e0000000-0000-4000-8000-000000000001/texto"
+    },
+    {
+     "sequencia": 2,
+     "dataHoraJuntada": "2025-03-10T10:00:00.000",
+     "idOrigem": "90000002",
+     "nome": "Atestado ortopedista",
+     "nivelSigilo": "PUBLICO",
+     "tipo": {
+      "codigo": 14490,
+      "nome": "Atestado Médico"
+     },
+     "arquivo": {
+      "tipo": "application/pdf",
+      "quantidadePaginas": 1
+     },
+     "hrefBinario": "/processos/09999991120254058100/documentos/e0000000-0000-4000-8000-000000000002/binario"
+    },
+    {
+     "sequencia": 3,
+     "dataHoraJuntada": "2025-03-10T10:00:00.000",
+     "idOrigem": "90000003",
+     "nome": "Ressonância lombar",
+     "nivelSigilo": "PUBLICO",
+     "tipo": {
+      "codigo": 14490,
+      "nome": "Exame Médico"
+     },
+     "arquivo": {
+      "tipo": "application/pdf",
+      "quantidadePaginas": 2
+     },
+     "hrefBinario": "/processos/09999991120254058100/documentos/e0000000-0000-4000-8000-000000000003/binario"
+    },
+    {
+     "sequencia": 3,
+     "dataHoraJuntada": "2025-03-10T10:00:00.000",
+     "idOrigem": "90000013",
+     "nome": "09. LAUDO PERICIAL ADM.pdf",
+     "nivelSigilo": "PUBLICO",
+     "tipo": {
+      "codigo": 14403,
+      "nome": "Documento Comprobatório"
+     },
+     "hrefBinario": "/processos/09999991120254058100/documentos/e0000000-0000-4000-8000-000000000013/binario"
+    },
+    {
+     "sequencia": 4,
+     "dataHoraJuntada": "2025-04-02T15:00:00.000",
+     "idOrigem": "90000004",
+     "nome": "Contestação",
+     "nivelSigilo": "PUBLICO",
+     "tipo": {
+      "codigo": 16,
+      "nome": "Contestação"
+     },
+     "hrefBinario": "/processos/09999991120254058100/documentos/e0000000-0000-4000-8000-000000000004/binario"
+    },
+    {
+     "sequencia": 5,
+     "dataHoraJuntada": "2025-05-20T18:30:00.000",
+     "idOrigem": "90000005",
+     "nome": "Laudo",
+     "nivelSigilo": "PUBLICO",
+     "tipo": {
+      "codigo": 14491,
+      "nome": "Laudo Pericial"
+     },
+     "arquivo": {
+      "tipo": "application/pdf",
+      "quantidadePaginas": 6
+     },
+     "hrefBinario": "/processos/09999991120254058100/documentos/e0000000-0000-4000-8000-000000000005/binario"
+    },
+    {
+     "sequencia": 5,
+     "dataHoraJuntada": "2025-05-20T18:30:00.450",
+     "idOrigem": "90000015",
+     "nome": "SEGURADA FICTICIA PDF.pdf",
+     "nivelSigilo": "PUBLICO",
+     "tipo": {
+      "codigo": 14491,
+      "nome": "Laudo Pericial"
+     },
+     "hrefBinario": "/processos/09999991120254058100/documentos/e0000000-0000-4000-8000-000000000015/binario"
+    },
+    {
+     "sequencia": 6,
+     "dataHoraJuntada": "2025-06-10T11:00:00.000",
+     "idOrigem": "90000006",
+     "nome": "Esclarecimentos",
+     "nivelSigilo": "PUBLICO",
+     "tipo": {
+      "codigo": 14403,
+      "nome": "Documento de Comprovação"
+     },
+     "hrefBinario": "/processos/09999991120254058100/documentos/e0000000-0000-4000-8000-000000000006/binario"
+    },
+    {
+     "sequencia": 7,
+     "dataHoraJuntada": "2025-07-01T09:00:00.000",
+     "idOrigem": "90000007",
+     "nome": "Sentença",
+     "nivelSigilo": "PUBLICO",
+     "tipo": {
+      "codigo": 550,
+      "nome": "Sentença"
+     },
+     "hrefBinario": "/processos/09999991120254058100/documentos/e0000000-0000-4000-8000-000000000007/binario"
+    },
+    {
+     "sequencia": 8,
+     "dataHoraJuntada": "2025-05-25T09:00:00.000",
+     "idOrigem": "90000016",
+     "nome": "Manifestação ao laudo pericial.pdf",
+     "nivelSigilo": "PUBLICO",
+     "tipo": {
+      "codigo": 14403,
+      "nome": "Petição (outras)"
+     },
+     "hrefBinario": "/processos/09999991120254058100/documentos/e0000000-0000-4000-8000-000000000016/binario"
+    }
+   ]
+  },
+  "tramitacoes": [
+   {
+    "grau": {
+     "sigla": "G2",
+     "nome": "2° Grau",
+     "numero": 2
+    },
+    "documentos": [
+     {
+      "sequencia": 1,
+      "dataHoraJuntada": "2025-03-10T10:00:05.000",
+      "idOrigem": "2300001",
+      "nome": "Petição inicial",
+      "nivelSigilo": "PUBLICO",
+      "tipo": {
+       "codigo": 202,
+       "nome": "Petição Inicial"
+      },
+      "arquivo": {
+       "tipo": "application/pdf",
+       "quantidadePaginas": 12
+      },
+      "hrefBinario": "/processos/09999991120254058100/documentos/f0000000-0000-4000-8000-000000000001/binario"
+     },
+     {
+      "sequencia": 5,
+      "dataHoraJuntada": "2025-05-20T18:30:20.000",
+      "idOrigem": "2300005",
+      "nome": "Laudo",
+      "nivelSigilo": "PUBLICO",
+      "tipo": {
+       "codigo": 14491,
+       "nome": "Laudo Pericial"
+      },
+      "arquivo": {
+       "tipo": "application/pdf",
+       "quantidadePaginas": 6
+      },
+      "hrefBinario": "/processos/09999991120254058100/documentos/f0000000-0000-4000-8000-000000000005/binario"
+     },
+     {
+      "sequencia": 7,
+      "dataHoraJuntada": "2025-07-01T09:00:00.000",
+      "idOrigem": "2300007",
+      "nome": "Sentença",
+      "nivelSigilo": "PUBLICO",
+      "tipo": {
+       "codigo": 550,
+       "nome": "Sentença"
+      },
+      "hrefBinario": "/processos/09999991120254058100/documentos/f0000000-0000-4000-8000-000000000007/binario"
+     },
+     {
+      "sequencia": 9,
+      "dataHoraJuntada": "2025-09-15T14:00:00.000",
+      "idOrigem": "2300009",
+      "nome": "Acórdão.html",
+      "nivelSigilo": "PUBLICO",
+      "tipo": {
+       "codigo": 14442,
+       "nome": "Acórdão"
+      },
+      "hrefBinario": "/processos/09999991120254058100/documentos/f0000000-0000-4000-8000-000000000009/binario"
+     }
+    ]
+   }
+  ]
+ }
+]

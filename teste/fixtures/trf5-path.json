@@ -1,0 +1,76 @@
+[
+  {
+    "_aviso": "Payload FICTÍCIO escrito à mão para testes (estrutura do endpoint ③ /processos/{cnj} do PDPJ, com 1º e 2º graus). Nenhum dado real.",
+    "numeroProcesso": "0500123-45.2024.4.05.8102",
+    "siglaTribunal": "TRF5",
+    "nivelSigilo": 0,
+    "tramitacaoAtual": {
+      "idOrigem": "82000000",
+      "idCodex": 6001,
+      "idFonteDadosCodex": 8001,
+      "instancia": "PRIMEIRO_GRAU",
+      "grau": { "sigla": "G1", "nome": "Primeiro Grau", "numero": 1 },
+      "ativo": true,
+      "dataHoraAjuizamento": "2024-05-06T13:40:02.500",
+      "valorAcao": 42360,
+      "tribunal": { "sigla": "TRF5", "nome": "Tribunal Regional Federal da 5ª Região", "segmento": "JUSTICA_FEDERAL" },
+      "classe": [{ "codigo": 436, "descricao": "Procedimento do Juizado Especial Cível" }],
+      "assunto": [{ "codigo": 6101, "descricao": "Rural (Art. 48/51)", "hierarquia": "(6101) Rural (Art. 48/51) | (6100) Aposentadoria por Idade (Art. 48/51) | (6094) Benefícios em Espécie | (195) DIREITO PREVIDENCIÁRIO" }],
+      "partes": [
+        { "polo": "ATIVO", "tipoParte": "AUTOR", "tipoPessoa": "FISICA", "nome": "BELTRANO FICTÍCIO DOS SANTOS", "representantes": [] },
+        { "polo": "PASSIVO", "tipoParte": "RÉU", "tipoPessoa": "JURIDICA", "nome": "INSTITUTO NACIONAL DO SEGURO SOCIAL", "representantes": [] }
+      ],
+      "distribuicao": [
+        { "dataHora": "2024-05-06T13:40:02.500", "orgaoJulgador": [{ "id": 4101, "nome": "17ª VARA FEDERAL - JUAZEIRO DO NORTE/CE", "jurisdicao": { "id": 2, "descricao": "Varas / Juízo" }, "tribunal": { "sigla": "TRF5", "segmento": "JUSTICA_FEDERAL" } }] }
+      ],
+      "movimentos": [
+        { "dataHora": "2024-05-06T13:40:02.500", "descricao": "Distribuído por sorteio para 17ª VARA FEDERAL" },
+        { "dataHora": "2025-05-02T09:00:00.000", "descricao": "Arquivado Definitivamente" }
+      ],
+      "documentos": [
+        { "sequencia": 1, "dataHoraJuntada": "2024-05-06T13:40:02.000", "idOrigem": "81999990", "nome": "Petição inicial", "nivelSigilo": "PUBLICO", "tipo": { "codigo": 202, "nome": "Petição Inicial" }, "hrefBinario": "/processos/05001234520244058102/documentos/d0000000-0000-4000-8000-000000000001/binario" },
+        { "sequencia": 2, "dataHoraJuntada": "2024-05-06T13:40:02.000", "idOrigem": "81999991", "nome": "Procuração", "nivelSigilo": "PUBLICO", "tipo": { "codigo": 161, "nome": "Procuração" }, "hrefBinario": "/processos/05001234520244058102/documentos/d0000000-0000-4000-8000-000000000002/binario" },
+        { "sequencia": 3, "dataHoraJuntada": "2024-05-06T13:40:02.000", "idOrigem": "81999992", "nome": "RG e CPF", "nivelSigilo": "PUBLICO", "tipo": { "codigo": 14480, "nome": "Documento de Identificação" }, "hrefBinario": "/processos/05001234520244058102/documentos/d0000000-0000-4000-8000-000000000003/binario" },
+        { "sequencia": 4, "dataHoraJuntada": "2024-05-06T13:40:02.000", "idOrigem": "81999993", "nome": "CNIS", "nivelSigilo": "PUBLICO", "tipo": { "codigo": 14403, "nome": "CNIS" }, "hrefBinario": "/processos/05001234520244058102/documentos/d0000000-0000-4000-8000-000000000004/binario" },
+        { "sequencia": 5, "dataHoraJuntada": "2024-05-06T13:40:02.000", "idOrigem": "81999994", "nome": "Autodeclaração do segurado especial", "nivelSigilo": "PUBLICO", "tipo": { "codigo": 14403, "nome": "Autodeclaração do Segurado Especial" }, "hrefBinario": "/processos/05001234520244058102/documentos/d0000000-0000-4000-8000-000000000005/binario" },
+        { "sequencia": 6, "dataHoraJuntada": "2024-05-06T13:40:02.000", "idOrigem": "81999995", "nome": "Indeferimento administrativo", "nivelSigilo": "PUBLICO", "tipo": { "codigo": 14403, "nome": "Indeferimento do Benefício" }, "hrefBinario": "/processos/05001234520244058102/documentos/d0000000-0000-4000-8000-000000000006/binario" },
+        { "sequencia": 7, "dataHoraJuntada": "2024-05-09T11:00:00.000", "idOrigem": "82000002", "nome": "Citação", "nivelSigilo": "PUBLICO", "tipo": { "codigo": 14520, "nome": "Expediente" }, "hrefBinario": "/processos/05001234520244058102/documentos/c0000000-0000-4000-8000-000000000002/binario" },
+        { "sequencia": 8, "dataHoraJuntada": "2024-06-20T17:05:00.000", "idOrigem": "82000003", "nome": "Contestação", "nivelSigilo": "PUBLICO", "tipo": { "codigo": 16, "nome": "Contestação" }, "hrefBinario": "/processos/05001234520244058102/documentos/c0000000-0000-4000-8000-000000000003/binario" },
+        { "sequencia": 9, "dataHoraJuntada": "2024-09-10T15:30:00.000", "idOrigem": "82000004", "nome": "Sentença", "nivelSigilo": "PUBLICO", "tipo": { "codigo": 550, "nome": "Sentença" }, "hrefBinario": "/processos/05001234520244058102/documentos/c0000000-0000-4000-8000-000000000004/binario" },
+        { "sequencia": 10, "dataHoraJuntada": "2024-09-25T10:15:00.000", "idOrigem": "82000005", "nome": "Recurso inominado", "nivelSigilo": "PUBLICO", "tipo": { "codigo": 225, "nome": "Recurso Inominado" }, "hrefBinario": "/processos/05001234520244058102/documentos/c0000000-0000-4000-8000-000000000005/binario" },
+        { "sequencia": 11, "dataHoraJuntada": "2024-10-15T09:20:00.000", "idOrigem": "82000006", "nome": "Contrarrazões", "nivelSigilo": "PUBLICO", "tipo": { "codigo": 18, "nome": "Contrarrazões" }, "hrefBinario": "/processos/05001234520244058102/documentos/c0000000-0000-4000-8000-000000000006/binario" }
+      ]
+    },
+    "tramitacoes": [
+      {
+        "idOrigem": "82100000",
+        "idCodex": 6002,
+        "idFonteDadosCodex": 8002,
+        "instancia": "SEGUNDO_GRAU",
+        "grau": { "sigla": "G2", "nome": "Segundo Grau", "numero": 2 },
+        "ativo": false,
+        "classe": [{ "codigo": 460, "descricao": "Recurso Inominado Cível" }],
+        "partes": [
+          { "polo": "ATIVO", "tipoParte": "RECORRENTE", "tipoPessoa": "FISICA", "nome": "BELTRANO FICTÍCIO DOS SANTOS", "representantes": [] },
+          { "polo": "PASSIVO", "tipoParte": "RECORRIDO", "tipoPessoa": "JURIDICA", "nome": "INSTITUTO NACIONAL DO SEGURO SOCIAL", "representantes": [] }
+        ],
+        "distribuicoes": [
+          { "dataHora": "2024-10-21T09:00:00.000", "orgaoJulgador": [{ "id": 4201, "nome": "2ª TURMA RECURSAL DO CEARÁ", "jurisdicao": { "id": 3, "descricao": "Turmas Recursais" } }] }
+        ],
+        "movimentos": [
+          { "dataHora": "2024-10-21T09:00:00.000", "descricao": "Distribuído por sorteio para 2ª Turma Recursal - Relator 3" },
+          { "dataHora": "2025-04-20T18:00:00.000", "descricao": "Baixa Definitiva" }
+        ],
+        "documentos": [
+          { "sequencia": 9, "dataHoraJuntada": "2024-09-10T15:30:00.000", "idOrigem": "82000004", "nome": "Sentença", "nivelSigilo": "PUBLICO", "tipo": { "codigo": 550, "nome": "Sentença" }, "hrefBinario": "/processos/05001234520244058102/documentos/c0000000-0000-4000-8000-000000000004/binario" },
+          { "sequencia": 10, "dataHoraJuntada": "2024-09-25T10:15:00.000", "idOrigem": "82000005", "nome": "Recurso inominado", "nivelSigilo": "PUBLICO", "tipo": { "codigo": 225, "nome": "Recurso Inominado" }, "hrefBinario": "/processos/05001234520244058102/documentos/c0000000-0000-4000-8000-000000000005/binario" },
+          { "sequencia": 20, "dataHoraJuntada": "2025-02-06T10:00:00.000", "idOrigem": "82000010", "nome": "Acórdão", "nivelSigilo": "PUBLICO", "tipo": { "codigo": 14442, "nome": "Acórdão" }, "hrefBinario": "/processos/05001234520244058102/documentos/c0000000-0000-4000-8000-000000000010/binario" },
+          { "sequencia": 21, "dataHoraJuntada": "2025-02-06T10:00:00.000", "idOrigem": "82000014", "nome": "Inteiro teor do acórdão", "nivelSigilo": "PUBLICO", "tipo": { "nome": "Inteiro Teor do Acórdão" }, "hrefBinario": "/processos/05001234520244058102/documentos/c0000000-0000-4000-8000-000000000014/binario" },
+          { "sequencia": 22, "dataHoraJuntada": "2025-02-12T16:00:00.000", "idOrigem": "82000011", "nome": "Embargos de declaração", "nivelSigilo": "PUBLICO", "tipo": { "codigo": 373, "nome": "Embargos de Declaração" }, "hrefBinario": "/processos/05001234520244058102/documentos/c0000000-0000-4000-8000-000000000011/binario" },
+          { "sequencia": 23, "dataHoraJuntada": "2025-03-10T14:00:00.000", "idOrigem": "82000012", "nome": "Acórdão dos embargos", "nivelSigilo": "PUBLICO", "tipo": { "codigo": 14442, "nome": "Acórdão" }, "hrefBinario": "/processos/05001234520244058102/documentos/c0000000-0000-4000-8000-000000000012/binario" },
+          { "sequencia": 24, "dataHoraJuntada": "2025-04-14T10:00:00.000", "idOrigem": "82000013", "nome": "Certidão de trânsito em julgado", "nivelSigilo": "PUBLICO", "tipo": { "nome": "Certidão Trânsito em Julgado" }, "hrefBinario": "/processos/05001234520244058102/documentos/c0000000-0000-4000-8000-000000000013/binario" }
+        ]
+      }
+    ]
+  }
+]

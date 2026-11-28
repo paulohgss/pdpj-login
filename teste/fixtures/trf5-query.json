@@ -1,0 +1,71 @@
+{
+  "_aviso": "Payload FICTÍCIO escrito à mão para testes (estrutura do endpoint ② ?numeroProcesso= do PDPJ, com 1º e 2º graus). Nenhum dado real.",
+  "total": 1,
+  "numberOfElements": 1,
+  "maxElementsSize": 1,
+  "content": [
+    {
+      "numeroProcesso": "0500123-45.2024.4.05.8102",
+      "nivelSigilo": 0,
+      "idCodexTribunal": 405,
+      "siglaTribunal": "TRF5",
+      "tramitacoes": [
+        {
+          "idCodex": 6001,
+          "idFonteDadosCodex": 8001,
+          "ativo": true,
+          "liminar": false,
+          "dataHoraAjuizamento": "2024-05-06T13:40:02.500",
+          "valorAcao": 42360,
+          "tribunal": { "sigla": "TRF5", "nome": "Tribunal Regional Federal da 5ª Região", "segmento": "JUSTICA_FEDERAL", "jtr": "405" },
+          "classe": [{ "codigo": 436, "descricao": "Procedimento do Juizado Especial Cível" }],
+          "assunto": [{ "codigo": 6101, "descricao": "Rural (Art. 48/51)", "hierarquia": "(6101) Rural (Art. 48/51) | (6100) Aposentadoria por Idade (Art. 48/51) | (6094) Benefícios em Espécie | (195) DIREITO PREVIDENCIÁRIO" }],
+          "orgaoJulgador": { "id": 4101, "nome": "17ª VARA FEDERAL - JUAZEIRO DO NORTE/CE" },
+          "ultimoMovimento": { "dataHora": "2025-05-02T09:00:00.000", "descricao": "Arquivado Definitivamente" },
+          "partes": [
+            { "polo": "ATIVO", "tipoParte": "AUTOR", "tipoPessoa": "FISICA", "nome": "BELTRANO FICTÍCIO DOS SANTOS", "documentosPrincipais": [{ "tipo": "CPF", "numero": "98765432100" }], "representantes": [{ "nome": "ADVOGADA DE TESTE", "tipoRepresentacao": "ADVOGADO", "situacao": "ATIVO", "cadastroReceitaFederal": [{ "tipo": "CPF", "numero": 1234567890 }] }] },
+            { "polo": "PASSIVO", "tipoParte": "RÉU", "tipoPessoa": "JURIDICA", "nome": "INSTITUTO NACIONAL DO SEGURO SOCIAL", "representantes": [] }
+          ],
+          "movimentos": [
+            { "dataHora": "2024-05-06T13:40:02.500", "descricao": "Distribuído por sorteio para 17ª VARA FEDERAL", "tipo": { "hierarquia": "/Serventuário/Distribuidor/Distribuição", "complementos": [] } },
+            { "dataHora": "2024-05-09T11:00:00.000", "descricao": "Expedição de Citação.", "idDocumento": "c0000000-0000-4000-8000-000000000002", "tipo": { "hierarquia": "/Serventuário/Escrivão-Diretor de Secretaria-Secretário Jurídico/Expedição de documento", "complementos": [{ "nome": "tipo_de_documento", "valor": { "descricao": "Citação" } }] }, "usuario": { "nome": "SERVIDOR FICTÍCIO", "login": "55555555555" } },
+            { "dataHora": "2024-06-20T17:05:00.000", "descricao": "Juntada de petição de Contestação", "idDocumento": "c0000000-0000-4000-8000-000000000003", "tipo": { "hierarquia": "/Serventuário/Escrivão-Diretor de Secretaria-Secretário Jurídico/Juntada/Petição", "complementos": [{ "nome": "tipo_de_peticao", "valor": { "descricao": "Contestação" } }] }, "usuario": { "nome": "PROCURADORA FEDERAL FICTÍCIA", "login": "66666666666" } },
+            { "dataHora": "2024-09-10T15:30:00.000", "descricao": "Julgado improcedente o pedido", "idDocumento": "c0000000-0000-4000-8000-000000000004", "tipo": { "hierarquia": "/Magistrado/Julgamento/Com Resolução do Mérito/Improcedência", "complementos": [] }, "magistrado": { "nome": "JUÍZA FEDERAL FICTÍCIA" }, "usuario": { "nome": "JUÍZA FEDERAL FICTÍCIA", "login": "77777777777" } },
+            { "dataHora": "2024-09-25T10:15:00.000", "descricao": "Juntada de petição de Recurso Inominado", "idDocumento": "c0000000-0000-4000-8000-000000000005", "tipo": { "hierarquia": "/Serventuário/Escrivão-Diretor de Secretaria-Secretário Jurídico/Juntada/Petição", "complementos": [{ "nome": "tipo_de_peticao", "valor": { "descricao": "Recurso Inominado" } }] }, "usuario": { "nome": "ADVOGADA DE TESTE", "login": "88888888888" } },
+            { "dataHora": "2024-10-15T09:20:00.000", "descricao": "Juntada de petição de Contrarrazões", "idDocumento": "c0000000-0000-4000-8000-000000000006", "tipo": { "hierarquia": "/Serventuário/Escrivão-Diretor de Secretaria-Secretário Jurídico/Juntada/Petição", "complementos": [{ "nome": "tipo_de_peticao", "valor": { "descricao": "Contrarrazões" } }] }, "usuario": { "nome": "PROCURADORA FEDERAL FICTÍCIA", "login": "66666666666" } },
+            { "dataHora": "2024-10-20T08:00:00.000", "descricao": "Remetidos os Autos (em grau de recurso) para Turma Recursal", "tipo": { "hierarquia": "/Serventuário/Escrivão-Diretor de Secretaria-Secretário Jurídico/Remessa", "complementos": [{ "nome": "motivo_da_remessa", "valor": { "descricao": "em grau de recurso" } }] } },
+            { "dataHora": "2025-04-22T10:00:00.000", "descricao": "Recebidos os autos", "tipo": { "hierarquia": "/Serventuário/Escrivão-Diretor de Secretaria-Secretário Jurídico/Recebimento", "complementos": [] } },
+            { "dataHora": "2025-05-02T09:00:00.000", "descricao": "Arquivado Definitivamente", "tipo": { "hierarquia": "/Serventuário/Escrivão-Diretor de Secretaria-Secretário Jurídico/Arquivista/Arquivamento/Definitivo", "complementos": [] } }
+          ]
+        },
+        {
+          "idCodex": 6002,
+          "idFonteDadosCodex": 8002,
+          "ativo": false,
+          "dataHoraAjuizamento": "2024-05-06T13:40:02.500",
+          "valorAcao": 42360,
+          "tribunal": { "sigla": "TRF5", "nome": "Tribunal Regional Federal da 5ª Região", "segmento": "JUSTICA_FEDERAL", "jtr": "405" },
+          "classe": [{ "codigo": 460, "descricao": "Recurso Inominado Cível" }],
+          "assunto": [{ "codigo": 6101, "descricao": "Rural (Art. 48/51)", "hierarquia": "(6101) Rural (Art. 48/51) | (6100) Aposentadoria por Idade (Art. 48/51) | (6094) Benefícios em Espécie | (195) DIREITO PREVIDENCIÁRIO" }],
+          "orgaoJulgador": { "id": 4201, "nome": "2ª TURMA RECURSAL DO CEARÁ" },
+          "ultimoMovimento": { "dataHora": "2025-04-20T18:00:00.000", "descricao": "Baixa Definitiva" },
+          "partes": [
+            { "polo": "ATIVO", "tipoParte": "RECORRENTE", "tipoPessoa": "FISICA", "nome": "BELTRANO FICTÍCIO DOS SANTOS", "representantes": [] },
+            { "polo": "PASSIVO", "tipoParte": "RECORRIDO", "tipoPessoa": "JURIDICA", "nome": "INSTITUTO NACIONAL DO SEGURO SOCIAL", "representantes": [] }
+          ],
+          "movimentos": [
+            { "dataHora": "2024-05-06T13:40:02.500", "descricao": "Distribuído por sorteio para 17ª VARA FEDERAL", "tipo": { "hierarquia": "/Serventuário/Distribuidor/Distribuição", "complementos": [] } },
+            { "dataHora": "2024-09-10T15:30:00.000", "descricao": "Julgado improcedente o pedido", "idDocumento": "c0000000-0000-4000-8000-000000000004", "tipo": { "hierarquia": "/Magistrado/Julgamento/Com Resolução do Mérito/Improcedência", "complementos": [] }, "magistrado": { "nome": "JUÍZA FEDERAL FICTÍCIA" } },
+            { "dataHora": "2024-10-21T09:00:00.000", "descricao": "Distribuído por sorteio para 2ª Turma Recursal - Relator 3", "tipo": { "hierarquia": "/Serventuário/Distribuidor/Distribuição", "complementos": [] } },
+            { "dataHora": "2025-01-15T12:00:00.000", "descricao": "Incluído em pauta para 05/02/2025 09:00.", "tipo": { "hierarquia": "/Serventuário/Escrivão-Diretor de Secretaria-Secretário Jurídico/Inclusão em pauta", "complementos": [] } },
+            { "dataHora": "2025-02-05T11:30:00.000", "descricao": "Deliberado em Sessão - Julgado", "tipo": { "hierarquia": "/Serventuário/Escrivão-Diretor de Secretaria-Secretário Jurídico/Deliberação em Sessão", "complementos": [] } },
+            { "dataHora": "2025-02-12T16:00:00.000", "descricao": "Juntada de petição de Embargos de declaração", "idDocumento": "c0000000-0000-4000-8000-000000000011", "tipo": { "hierarquia": "/Serventuário/Escrivão-Diretor de Secretaria-Secretário Jurídico/Juntada/Petição", "complementos": [{ "nome": "tipo_de_peticao", "valor": { "descricao": "Embargos de declaração" } }] }, "usuario": { "nome": "ADVOGADA DE TESTE", "login": "88888888888" } },
+            { "dataHora": "2025-03-10T14:00:00.000", "descricao": "Embargos de Declaração Não-acolhidos", "idDocumento": "c0000000-0000-4000-8000-000000000012", "tipo": { "hierarquia": "/Magistrado/Julgamento/Com Resolução do Mérito/Não-Acolhimento de Embargos de Declaração", "complementos": [] }, "magistrado": { "nome": "JUIZ RELATOR FICTÍCIO" } },
+            { "dataHora": "2025-04-14T10:00:00.000", "descricao": "Juntada de Certidão de Trânsito em Julgado", "idDocumento": "c0000000-0000-4000-8000-000000000013", "tipo": { "hierarquia": "/Serventuário/Escrivão-Diretor de Secretaria-Secretário Jurídico/Juntada/Documento", "complementos": [] } },
+            { "dataHora": "2025-04-20T18:00:00.000", "descricao": "Baixa Definitiva", "tipo": { "hierarquia": "/Serventuário/Distribuidor/Baixa Definitiva", "complementos": [] } }
+          ]
+        }
+      ]
+    }
+  ]
+}

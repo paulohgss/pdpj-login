@@ -1,0 +1,76 @@
+{
+  "_sobre": "Vetores das funções puras. Os testes JS (teste/puras.test.mjs) e Python (python/tests/test_puras.py) passam pelos MESMOS casos: se um lado mudar de comportamento, o teste do outro acusa. Ao mudar uma regra, mude aqui primeiro.",
+  "respostaMascarada": [
+    ["Codex indisponivel ao buscar stream binario do documento: 401 Unauthorized: [no body]", "transitorio"],
+    ["  codex INDISPONÍVEL agora", "transitorio"],
+    ["<html><body>401 Unauthorized</body></html>", "transitorio"],
+    ["<html><title>502 Bad Gateway</title></html>", "transitorio"],
+    ["<html><head><title>503</title></head></html>", "transitorio"],
+    ["{\"code\":404,\"message\":\"Não foram encontrados registros\"}", "vazio"],
+    ["{\"code\": 410, \"message\": \"Gone\"}", "vazio"],
+    ["{\"code\":404}", "vazio"],
+    ["{\"code\":400}", ""],
+    ["{\"numeroProcesso\":\"1\"}", ""],
+    ["", ""],
+    ["Despacho: cite-se. O erro 502 bad gateway citado pela parte não procede.", "transitorio"],
+    ["%PDF-1.4 conteúdo real", ""]
+  ],
+  "htmlParaTexto": [
+    ["<p>Concess&atilde;o do benef&iacute;cio</p><p>Linha 2</p>", "Concessão do benefício\nLinha 2"],
+    ["PENS<B><FONT>&Atilde;</FONT></B>O", "PENSÃO"],
+    ["<table><tr><td>A</td><td>B</td></tr></table>", "A B"],
+    ["a<br>b<br/>c", "a\nb\nc"],
+    ["<style>p{color:red}</style><script>x()</script>texto", "texto"],
+    ["&lt;script&gt; &amp; &#231;&#xE3;o &desconhecida;", "<script> & ção &desconhecida;"],
+    ["<!-- nota --><div>  muitos    espaços  </div>\n\n\n\n<div>fim</div>", "muitos espaços\n\nfim"]
+  ],
+  "pareceHtml": [
+    ["<p>texto</p>", true],
+    ["<!DOCTYPE html><html>", true],
+    ["Texto com &atilde; entidade", true],
+    ["se a < b > c então", false],
+    ["a<b e x<y", false],
+    ["Texto puro sem marca", false],
+    ["", false]
+  ],
+  "prepararTexto": [
+    ["<p>Ol&aacute;\u0000 mundo</p>", "Olá mundo"],
+    ["  texto puro  ", "texto puro"],
+    ["   ", null],
+    ["<p></p>", null]
+  ],
+  "extrairNumeros": [
+    ["P01;21ª;0016631-16.2025.4.05.8100;x\nP02;00016962220264058104;0016631-16.2025.4.05.8100", ["0016631-16.2025.4.05.8100", "0001696-22.2026.4.05.8104"]],
+    ["nenhum número aqui 123", []],
+    ["0201234-56.2025.8.06.0154 e 0201234562025806.0154", ["0201234-56.2025.8.06.0154"]]
+  ],
+  "uuidDe": [
+    ["/processos/02012345620258060154/documentos/B0000000-0000-4000-8000-000000000001/binario", "b0000000-0000-4000-8000-000000000001"],
+    ["/processos/1/documentos/abc/texto", "abc"],
+    ["", ""]
+  ],
+  "dataDistribuicao": [
+    [{ "tramitacaoAtual": { "dataHoraUltimaDistribuicao": "2025-02-10T09:12:44.120" } }, "20250210091244"],
+    [[{ "tramitacaoAtual": { "distribuicao": [{ "dataHora": "2024-05-06T13:40:02.500" }] } }], "20240506134002"],
+    [{ "content": [{ "tramitacoes": [{ "distribuicoes": [{ "dataHora": "2023-01-02T03:04:05" }] }] }] }, "20230102030405"],
+    [{ "tramitacaoAtual": { "dataDistribuicao": "2025-02" } }, ""],
+    [null, ""]
+  ],
+  "extensaoDe": [
+    ["application/pdf", "JVBERi0xLjQK", ".pdf"],
+    ["text/plain", "PHA+Q2l0YcOnw6NvPC9wPg==", ".html"],
+    ["text/plain", "dGV4dG8gcHVybw==", ".txt"],
+    ["", "/9j/4AAQ", ".jpg"],
+    ["", "iVBORw0KGgo=", ".png"],
+    ["application/octet-stream", "AAECAw==", ".bin"],
+    ["video/mp4", "AAAAIGZ0eXA=", ".mp4"]
+  ],
+  "lerFormularioKc": [
+    ["<form id=\"kc-form-login\" action=\"/a?x=1&amp;y=2\"><input type=\"hidden\" name=\"phrase\" value=\"p&amp;q\"><input type=\"hidden\" value=\"v\" name=\"n\"></form>", { "action": "/a?x=1&y=2", "campos": { "phrase": "p&q", "n": "v" } }],
+    ["<form method=\"post\" action=\"/outro\"><input type=\"text\" name=\"x\" value=\"1\"></form>", { "action": "/outro", "campos": {} }]
+  ],
+  "limparDadosPessoais": [
+    [{ "partes": [{ "nome": "A", "documentosPrincipais": [1], "representantes": [{ "nome": "B", "oab": [1], "cadastroReceitaFederal": [{ "numero": 1 }] }] }], "usuario": { "nome": "C", "login": "1" }, "outrosNomes": ["x"] },
+     { "partes": [{ "nome": "A", "representantes": [{ "nome": "B" }] }], "usuario": { "nome": "C" } }]
+  ]
+}

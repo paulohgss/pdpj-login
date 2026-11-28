@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdpj-login"
+version = "0.1.0"
+description = "Login do advogado no PJe/SSO do CNJ e acesso ao PDPJ (consulta, peças e texto extraído). Espelho Python do pacote JS do mesmo repositório."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[tool.setuptools]
+packages = ["pdpj_login"]

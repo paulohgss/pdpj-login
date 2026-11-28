@@ -1,0 +1,58 @@
+{
+  "_aviso": "Payload FICTÍCIO escrito à mão para testes (estrutura do endpoint ② ?numeroProcesso= do PDPJ). Nenhum dado real.",
+  "total": 1,
+  "numberOfElements": 1,
+  "maxElementsSize": 1,
+  "content": [
+    {
+      "numeroProcesso": "0201234-56.2025.8.06.0154",
+      "nivelSigilo": 0,
+      "idCodexTribunal": 806,
+      "siglaTribunal": "TJCE",
+      "tramitacoes": [
+        {
+          "idCodex": 5001,
+          "idFonteDadosCodex": 7001,
+          "ativo": true,
+          "liminar": false,
+          "permitePeticionar": true,
+          "nivelSigilo": 0,
+          "dataHoraAjuizamento": "2025-02-10T09:12:44.120",
+          "dataHoraUltimaDistribuicao": "2025-02-10T09:12:44.120",
+          "valorAcao": 18500.5,
+          "tribunal": { "sigla": "TJCE", "nome": "Tribunal de Justiça do Estado do Ceará", "segmento": "JUSTICA_ESTADUAL", "jtr": "806" },
+          "classe": [{ "codigo": 7, "descricao": "Procedimento Comum Cível" }],
+          "assunto": [{ "codigo": 6108, "descricao": "Incapacidade Laborativa Parcial", "hierarquia": "(6108) Incapacidade Laborativa Parcial | (6107) Auxílio-Acidente (Art. 86) | (6094) Benefícios em Espécie | (195) DIREITO PREVIDENCIÁRIO" }],
+          "orgaoJulgador": { "id": 3101, "nome": "2ª VARA CÍVEL DA COMARCA DE QUIXADÁ" },
+          "ultimoMovimento": { "dataHora": "2025-09-02T10:00:00.000", "descricao": "Conclusos para julgamento" },
+          "partes": [
+            {
+              "polo": "ATIVO", "tipoParte": "AUTOR", "tipoPessoa": "FISICA", "nome": "FULANA DE TAL FICTÍCIA", "sigilosa": false,
+              "documentosPrincipais": [{ "tipo": "CPF", "numero": "12345678909" }],
+              "representantes": [{ "nome": "ADVOGADO DE TESTE", "tipoRepresentacao": "ADVOGADO", "situacao": "ATIVO", "oab": [{ "numero": "99999", "uf": "CE" }], "cadastroReceitaFederal": [{ "tipo": "CPF", "numero": 9876543210 }] }]
+            },
+            {
+              "polo": "PASSIVO", "tipoParte": "RÉU", "tipoPessoa": "JURIDICA", "nome": "INSTITUTO NACIONAL DO SEGURO SOCIAL", "sigilosa": false,
+              "documentosPrincipais": [{ "tipo": "CNPJ", "numero": "29979036000140" }],
+              "outrosNomes": [{ "nome": "INSS", "tipo": "ALCUNHA" }],
+              "representantes": []
+            }
+          ],
+          "movimentos": [
+            { "sequencia": 1, "dataHora": "2025-02-10T09:12:44.120", "descricao": "Distribuído por sorteio", "tipo": { "nome": "Distribuição", "hierarquia": "/Serventuário/Distribuidor/Distribuição", "complementos": [] } },
+            { "sequencia": 2, "dataHora": "2025-02-14T15:20:10.000", "descricao": "Concedida a gratuidade da justiça e não concedida a antecipação de tutela", "idDocumento": "a0000000-0000-4000-8000-000000000001", "tipo": { "nome": "Não-Concessão", "hierarquia": "/Magistrado/Decisão/Não-Concessão/Antecipação de tutela", "complementos": [] }, "magistrado": { "nome": "JUIZ FICTÍCIO DE TESTE" }, "usuario": { "nome": "JUIZ FICTÍCIO DE TESTE", "login": "11111111111" } },
+            { "sequencia": 3, "dataHora": "2025-02-17T08:00:00.000", "descricao": "Expedição de Citação.", "idDocumento": "a0000000-0000-4000-8000-000000000002", "tipo": { "nome": "Expedição de documento", "hierarquia": "/Serventuário/Escrivão-Diretor de Secretaria-Secretário Jurídico/Expedição de documento", "complementos": [{ "nome": "tipo_de_documento", "categoria": "documento", "valor": { "codigo": "1", "descricao": "Citação" } }] }, "usuario": { "nome": "SERVIDOR FICTÍCIO", "login": "33333333333" } },
+            { "sequencia": 4, "dataHora": "2025-03-31T16:43:00.000", "descricao": "Juntada de Petição de contestação", "idDocumento": "a0000000-0000-4000-8000-000000000003", "tipo": { "nome": "Petição", "hierarquia": "/Serventuário/Escrivão-Diretor de Secretaria-Secretário Jurídico/Juntada/Petição", "complementos": [{ "nome": "tipo_de_peticao", "categoria": "peticao", "valor": { "codigo": "2", "descricao": "Contestação" } }] }, "usuario": { "nome": "PROCURADOR FEDERAL FICTÍCIO", "login": "22222222222" } },
+            { "sequencia": 5, "dataHora": "2025-04-07T10:00:00.000", "descricao": "Expedida/certificada a comunicação eletrônica Documento: 81000004", "tipo": { "nome": "Expedida-Certificada", "hierarquia": "/Serventuário/Escrivão-Diretor de Secretaria-Secretário Jurídico/Comunicação eletrônica/Expedida-Certificada", "complementos": [] } },
+            { "sequencia": 6, "dataHora": "2025-04-08T00:10:00.000", "descricao": "Disponibilizado no DJ Eletrônico em 08/04/2025 Documento: 81000004", "tipo": { "nome": "Disponibilização no Diário da Justiça Eletrônico", "hierarquia": "/Serventuário/Escrivão-Diretor de Secretaria-Secretário Jurídico/Disponibilização no Diário da Justiça Eletrônico", "complementos": [{ "nome": "data", "categoria": "data", "valor": { "descricao": "08/04/2025" } }] } },
+            { "sequencia": 7, "dataHora": "2025-04-09T00:10:00.000", "descricao": "Publicado Intimação em 09/04/2025. Documento: 81000004", "tipo": { "nome": "Publicação", "hierarquia": "/Serventuário/Escrivão-Diretor de Secretaria-Secretário Jurídico/Publicação", "complementos": [{ "nome": "ato_publicado", "categoria": "ato", "valor": { "descricao": "Intimação" } }, { "nome": "data", "categoria": "data", "valor": { "descricao": "09/04/2025" } }] } },
+            { "sequencia": 8, "dataHora": "2025-04-29T14:12:00.000", "descricao": "Juntada de Petição de réplica", "idDocumento": "a0000000-0000-4000-8000-000000000005", "tipo": { "nome": "Petição", "hierarquia": "/Serventuário/Escrivão-Diretor de Secretaria-Secretário Jurídico/Juntada/Petição", "complementos": [{ "nome": "tipo_de_peticao", "categoria": "peticao", "valor": { "codigo": "3", "descricao": "Réplica" } }] }, "usuario": { "nome": "ADVOGADO DE TESTE", "login": "44444444444" } },
+            { "sequencia": 9, "dataHora": "2025-06-03T11:00:00.000", "descricao": "Decisão de Saneamento e Organização", "idDocumento": "a0000000-0000-4000-8000-000000000006", "tipo": { "nome": "Decisão de Saneamento e Organização", "hierarquia": "/Magistrado/Decisão/Decisão de Saneamento e Organização", "complementos": [] }, "magistrado": { "nome": "JUIZ FICTÍCIO DE TESTE" }, "usuario": { "nome": "JUIZ FICTÍCIO DE TESTE", "login": "11111111111" } },
+            { "sequencia": 10, "dataHora": "2025-08-20T09:30:00.000", "descricao": "Audiência de instrução e julgamento realizada", "idDocumento": "a0000000-0000-4000-8000-000000000007", "tipo": { "nome": "Audiência", "hierarquia": "/Serventuário/Escrivão-Diretor de Secretaria-Secretário Jurídico/Audiência", "complementos": [{ "nome": "tipo_de_audiencia", "categoria": "audiencia", "valor": { "descricao": "Instrução e Julgamento" } }, { "nome": "situacao_da_audiencia", "categoria": "audiencia", "valor": { "descricao": "realizada" } }] } },
+            { "sequencia": 11, "dataHora": "2025-09-02T10:00:00.000", "descricao": "Conclusos para julgamento", "tipo": { "nome": "Conclusão", "hierarquia": "/Serventuário/Escrivão-Diretor de Secretaria-Secretário Jurídico/Conclusão", "complementos": [{ "nome": "tipo_de_conclusao", "categoria": "conclusao", "valor": { "descricao": "para julgamento" } }] }, "usuario": { "nome": "SERVIDOR FICTÍCIO", "login": "33333333333" } }
+          ]
+        }
+      ]
+    }
+  ]
+}

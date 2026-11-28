@@ -1,0 +1,22 @@
+{
+ "_aviso": "FICTÍCIO – escrito à mão com a estrutura do endpoint ② (/processos?numeroProcesso=). Nenhum dado real.",
+ "total": 1, "numberOfElements": 1, "maxElementsSize": 1,
+ "content": [
+  {
+   "numeroProcesso": "09999991120254058100", "nivelSigilo": 0, "siglaTribunal": "TRF5",
+   "tramitacoes": [
+    {
+     "nivelSigilo": 0,
+     "movimentos": [
+      { "sequencia": 1, "dataHora": "2025-03-10T10:00:00.000", "descricao": "Juntada de Petição inicial", "idDocumento": "e0000000-0000-4000-8000-000000000001", "usuario": { "nome": "ADVOGADA FICTÍCIA", "login": "44444444444" }, "tipo": { "hierarquia": "/Serventuário/Escrivão-Diretor de Secretaria-Secretário Jurídico/Juntada/Petição" } },
+      { "sequencia": 2, "dataHora": "2025-03-10T10:00:00.000", "descricao": "Juntada de documento", "idDocumento": "e0000000-0000-4000-8000-000000000002", "usuario": { "nome": "ADVOGADA FICTÍCIA", "login": "44444444444" } },
+      { "sequencia": 3, "dataHora": "2025-04-02T15:00:00.000", "descricao": "Juntada de Petição de contestação", "idDocumento": "e0000000-0000-4000-8000-000000000004", "usuario": { "nome": "PROCURADOR FEDERAL FICTÍCIO", "login": "22222222222" } },
+      { "sequencia": 4, "dataHora": "2025-05-20T18:30:00.000", "descricao": "Juntada de Petição de laudo pericial", "idDocumento": "e0000000-0000-4000-8000-000000000005", "usuario": { "nome": "DR. PERITO FICTÍCIO", "login": "55555555555" }, "tipo": { "hierarquia": "/Serventuário/Escrivão-Diretor de Secretaria-Secretário Jurídico/Juntada/Laudo" } },
+      { "sequencia": 5, "dataHora": "2025-06-10T11:00:00.000", "descricao": "Juntada de esclarecimentos do perito", "idDocumento": "e0000000-0000-4000-8000-000000000006", "usuario": { "nome": "DR. PERITO FICTÍCIO", "login": "55555555555" } },
+      { "sequencia": 6, "dataHora": "2025-07-01T09:00:00.000", "descricao": "Julgado procedente o pedido", "idDocumento": "e0000000-0000-4000-8000-000000000007", "usuario": { "nome": "JUIZ FEDERAL FICTÍCIO", "login": "11111111111" }, "magistrado": { "nome": "JUIZ FEDERAL FICTÍCIO" }, "tipo": { "hierarquia": "/Magistrado/Julgamento/Com Resolução do Mérito/Procedência" } }
+     ]
+    }
+   ]
+  }
+ ]
+}

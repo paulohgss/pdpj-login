@@ -1,0 +1,23 @@
+{
+  "name": "pdpj-login",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Login do advogado no PJe/SSO do CNJ e acesso ao PDPJ: consulta de processos, download das peças e do texto extraído. Fonte única para Égide, IusPrev, relatorio-juridico e tipagem-medica.",
+  "type": "module",
+  "exports": {
+    ".": { "types": "./types/index.d.ts", "default": "./src/index.mjs" },
+    "./node": { "types": "./types/node.d.ts", "default": "./src/node/index.mjs" },
+    "./node/cli": "./src/node/cli-autos.mjs",
+    "./teste/simulador": "./teste/simulador-pdpj.mjs",
+    "./package.json": "./package.json"
+  },
+  "bin": { "pdpj-autos": "bin/pdpj-autos.mjs" },
+  "files": ["src", "bin", "types", "teste/simulador-pdpj.mjs", "teste/fixtures", "README.md", "CHANGELOG.md"],
+  "scripts": {
+    "test": "node --test \"teste/*.test.mjs\"",
+    "test:python": "python -m unittest discover -s python/tests -v",
+    "test:tudo": "npm test && npm run test:python",
+    "referencia": "node teste/referencia.mjs"
+  },
+  "engines": { "node": ">=20" }
+}
